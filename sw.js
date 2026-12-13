@@ -1,7 +1,7 @@
 /* Service worker «Дисциплины» (PWA): офлайн-запуск с экрана «Домой».
  * Навигация — сначала сеть (свежая версия), при офлайне — кэш.
  * Ассеты с хэшем в имени — из кэша. Запросы к Supabase не кэшируются. */
-const CACHE = 'discipline-pwa-v1'
+const CACHE = 'discipline-pwa-v2'
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/icon-192.png']
 
 self.addEventListener('install', (event) => {
